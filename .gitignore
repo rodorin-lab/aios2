@@ -1,0 +1,23 @@
+# Large binaries
+*.so
+*.dll
+*.zip
+*.webm
+*.mp4
+*.otf
+*.ttf
+*.pack
+
+# Submodules / big dirs
+MungPlex/
+moonstone_source/media/
+moonstone_source/fonts/
+
+# Python
+__pycache__/
+*.pyc
+.env
+*.log
+
+# Node
+node_modules/
